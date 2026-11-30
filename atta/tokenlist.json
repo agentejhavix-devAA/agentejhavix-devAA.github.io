@@ -1,0 +1,17 @@
+{
+  "name": "attenciona",
+  "logoURI": "https://attenciona.com/atta/marca/atta-256.png",
+  "keywords": ["attenciona", "ATTA", "base"],
+  "timestamp": "2026-11-30T00:00:00.000Z",
+  "version": { "major": 1, "minor": 0, "patch": 0 },
+  "tokens": [
+    {
+      "chainId": 8453,
+      "address": "0x680f2D99a42AA4f3361c2ec3F96492775812d05B",
+      "name": "attenciona",
+      "symbol": "ATTA",
+      "decimals": 18,
+      "logoURI": "https://attenciona.com/atta/marca/atta-256.png"
+    }
+  ]
+}
