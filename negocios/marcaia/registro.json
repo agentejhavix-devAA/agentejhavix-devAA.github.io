@@ -5331,5 +5331,13 @@
     "fecha": "2026-11-08",
     "tipo": "negomazon-afiliado-amazon",
     "estado": "publicado"
+  },
+  "62cbdd9c3b": {
+    "dominio": "attenciona.com/negomazon/relojprogramablejusto",
+    "negocio": "Reloj programable justo",
+    "slug": "relojprogramablejusto",
+    "fecha": "2026-12-04",
+    "tipo": "negomazon-afiliado-amazon",
+    "estado": "publicado"
   }
 }
